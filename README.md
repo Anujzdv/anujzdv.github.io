@@ -25,4 +25,7 @@ Personal portfolio for software engineering work across applied AI, backend syst
 
 The experience section lists virtual internships with EduSkills, AICTE, AWS Academy, Google for Developers, and Zscaler based on the portfolio owner's supplied details.
 
-The responsive static portfolio is hosted on GitHub Pages. Only the four selected projects above are featured; source repositories provide a fallback where a live deployment is unavailable.
+The responsive static portfolio is hosted on GitHub Pages. Project galleries use optimized screenshots supplied for CricketConnect and SyntaxFlow; click a screenshot to open the full image. Only the four selected projects above are featured; source repositories provide a fallback where a live deployment is unavailable.
+
+
+Screenshot files are stored under `assets/projects/`.
