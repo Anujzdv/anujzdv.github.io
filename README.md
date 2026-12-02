@@ -21,9 +21,18 @@ Personal portfolio for software engineering work across applied AI, backend syst
 - **Introduction to Object-Oriented Programming in C++** — University of London, Jul 2025 · ID: M7O5QW06X6Z1 · [Credential](https://www.coursera.org/account/accomplishments/verify/M7O5QW06X6Z1)
 - **Fundamentals of Cybersecurity (EDU-102)** — Zscaler, Feb 2025–Feb 2027 · ID: hsup7vugmpzz · [Credential](https://verify.skilljar.com/c/hsup7vugmpzz)
 - **Programming for Everybody (Getting Started with Python)** — University of Michigan, Mar 2025 · ID: ND111BD5THUO · [Credential](https://www.coursera.org/account/accomplishments/verify/ND111BD5THUO)
-- **AWS Cloud Graduate** — AICTE & AWS Academy. Credential URL not supplied.
 
 The experience section lists virtual internships with EduSkills, AICTE, AWS Academy, Google for Developers, and Zscaler based on the portfolio owner's supplied details.
+
+## Virtual internships
+
+- **Cloud Virtual Internship** — EduSkills / AICTE; AWS Academy curriculum provider, Jul–Sep 2025, 10 weeks. [Certificate](assets/internships/cloud-certificate.jpg) · ID: 1b61215e7d7fba4bf33bdcaa70239138
+- **AI-ML Virtual Internship** — EduSkills India Edu Program, supported by Google for Developers, Jan–Mar 2025, 10 weeks. [Certificate](assets/internships/ai-ml-certificate.jpg) · ID: e6b86b8d368823fccf266ec76ecde083
+- **Networking Virtual Internship** — EduSkills / Zscaler, Oct–Dec 2024, 10 weeks. [Certificate](assets/internships/networking-certificate.jpg) · ID: b4ba403ae9fb0ac13ecd8bf249db298
+
+## Coding practice
+
+- **LeetCode:** [anujzdv](https://leetcode.com/u/anujzdv/)
 
 The responsive static portfolio is hosted on GitHub Pages. Project galleries use optimized screenshots supplied for CricketConnect and SyntaxFlow; click a screenshot to open the full image. Only the four selected projects above are featured; source repositories provide a fallback where a live deployment is unavailable.
 
