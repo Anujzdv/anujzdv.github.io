@@ -36,11 +36,11 @@
     .more-link{margin-top:20px;font-size:12px;color:#526057}.more-link a{color:var(--green);font-weight:700}
     .stack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stack-card{border-top:2px solid var(--green);padding:17px 0}.stack-card h3{font:700 13px var(--display);margin:0 0 9px}.stack-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.9}
     .education{display:grid;grid-template-columns:1fr 1fr;gap:24px}.education-card{border:1px solid var(--line);background:#fff;padding:22px;border-radius:8px}.education-card .school{font:700 16px var(--display);margin-bottom:5px}.education-card p{color:var(--muted);font-size:13px;margin:0}.education-card .degree{color:#3d4941;font-weight:600;margin-bottom:5px}.timeline{font:10px var(--mono);color:var(--green);margin-top:14px}
-    .github-panel{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:#18201d;color:white;border-radius:10px;padding:27px 30px}.github-panel h3{font:700 18px var(--display);margin:0 0 4px}.github-panel p{margin:0;color:#b4c0b6;font-size:12px}.repo-updates{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.repo-chip{border:1px solid #425047;color:#e0e8e1;border-radius:5px;padding:6px 9px;font:10px var(--mono)}.repo-chip:hover{background:#25352a}.github-panel .button-secondary{white-space:nowrap}
+    .cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}.cert-item{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}.cert-item h3{font:700 14px var(--display);margin:4px 0 0}.cert-issuer{font:10px var(--mono);color:var(--green);letter-spacing:.04em}.cert-type{font:10px var(--mono);color:var(--muted);white-space:nowrap}.github-panel{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:#18201d;color:white;border-radius:10px;padding:27px 30px}.github-panel h3{font:700 18px var(--display);margin:0 0 4px}.github-panel p{margin:0;color:#b4c0b6;font-size:12px}.repo-updates{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.repo-chip{border:1px solid #425047;color:#e0e8e1;border-radius:5px;padding:6px 9px;font:10px var(--mono)}.repo-chip:hover{background:#25352a}.github-panel .button-secondary{white-space:nowrap}
     .contact{background:#e9eee8;border-top:1px solid var(--line)}.contact-row{display:flex;align-items:end;justify-content:space-between;gap:20px}.contact h2{font:700 clamp(36px,6vw,65px)/1 var(--display);letter-spacing:-.07em;margin:10px 0 14px}.contact-copy{color:#58645c;font-size:14px;margin:0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{background:white;border:1px solid #d8e0d7;border-radius:6px;padding:10px 13px;font-size:12px;font-weight:700}.contact-links a:hover{border-color:var(--green);color:var(--green)}
     footer{padding:20px 0;color:#758078;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:16px;align-items:center}.footer-links{display:flex;gap:16px}.footer-links a:hover{color:var(--green)}
     @media(max-width:780px){.shell{width:min(var(--max),calc(100% - 36px))}.topbar{height:64px}.nav-links{display:none;position:absolute;top:63px;left:0;right:0;padding:16px 20px 20px;background:var(--paper);border-bottom:1px solid var(--line);align-items:flex-start;flex-direction:column;gap:14px}.nav-links.open{display:flex}.menu-toggle{display:inline-grid;place-items:center}.hero{padding:65px 0 56px;grid-template-columns:1fr;gap:30px}.hero h1{font-size:clamp(48px,12vw,76px)}.hero-art{min-height:280px;max-width:480px;width:100%;margin:auto}.terminal{min-height:185px}.section{padding:58px 0}.about{grid-template-columns:1fr;gap:25px}.section-head{display:block}.section-intro{margin-top:12px}.project.featured{grid-template-columns:1fr}.project.featured .project-visual{min-height:220px}.project.featured .project-content{padding:23px}.github-panel{grid-template-columns:1fr}.github-panel .button-secondary{justify-self:start}.contact-row{align-items:flex-start;flex-direction:column}.stack-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:520px){.shell{width:calc(100% - 30px)}.nav-actions .nav-icon:nth-child(2){display:none}.hero{padding-top:52px}.hero-lede{font-size:16px}.hero-art{min-height:250px}.portrait-card{padding:14px}.terminal{padding:16px;min-height:175px;font-size:11px}.float-label{right:0;bottom:15px}.section{padding:48px 0}.project-grid{grid-template-columns:1fr}.project.featured{grid-column:auto}.project-visual{min-height:170px}.principles{gap:8px}.principle{padding:13px}.stack-grid,.education{grid-template-columns:1fr}.github-panel{padding:22px 18px}.contact-links{gap:7px}.footer-row{align-items:flex-start;flex-direction:column}.demo-toggle iframe{height:350px}}
+    @media(max-width:520px){.shell{width:calc(100% - 30px)}.nav-actions .nav-icon:nth-child(2){display:none}.hero{padding-top:52px}.hero-lede{font-size:16px}.hero-art{min-height:250px}.portrait-card{padding:14px}.terminal{padding:16px;min-height:175px;font-size:11px}.float-label{right:0;bottom:15px}.section{padding:48px 0}.project-grid{grid-template-columns:1fr}.project.featured{grid-column:auto}.project-visual{min-height:170px}.principles{gap:8px}.principle{padding:13px}.stack-grid,.education,.cert-grid{grid-template-columns:1fr}.github-panel{padding:22px 18px}.contact-links{gap:7px}.footer-row{align-items:flex-start;flex-direction:column}.demo-toggle iframe{height:350px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -135,7 +135,7 @@
           <article class="project">
             <div class="project-visual placeholder"><span class="visual-symbol">⟡ / AI</span></div>
             <div class="project-content">
-              <div class="project-topline"><span class="project-type">Applied AI</span><span class="project-no">02</span></div>
+              <div class="project-topline"><span class="project-type">Applied AI</span><span class="project-no">01</span></div>
               <h3>AI Talent Intelligence Platform</h3>
               <p>AI-assisted resume analysis, job matching, interview question generation, and personalized learning recommendations in one hiring workflow.</p>
               <div class="tags"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">RAG</span></div>
@@ -145,27 +145,27 @@
           <article class="project">
             <div class="project-visual placeholder"><span class="visual-symbol">&lt;/&gt;</span></div>
             <div class="project-content">
-              <div class="project-topline"><span class="project-type">Developer learning</span><span class="project-no">03</span></div>
+              <div class="project-topline"><span class="project-type">Developer learning</span><span class="project-no">02</span></div>
               <h3>SyntaxFlow</h3>
               <p>A developer learning platform with technical quizzes, timed challenges, a code-sharing feed, and an adaptive practice engine.</p>
               <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Jest</span></div>
-              <div class="project-links"><a href="https://github.com/Anujzdv/syntaxflow-frontend" target="_blank" rel="noreferrer">Frontend ↗</a><a href="https://github.com/Anujzdv/syntaxflow-backend" target="_blank" rel="noreferrer">Backend ↗</a></div>
+              <div class="project-links"><a href="https://syntaxflow.tech/" target="_blank" rel="noreferrer">Live app ↗</a><a href="https://github.com/Anujzdv/syntaxflow-frontend" target="_blank" rel="noreferrer">Frontend repo ↗</a><a href="https://github.com/Anujzdv/syntaxflow-backend" target="_blank" rel="noreferrer">Backend repo ↗</a></div>
             </div>
           </article>
           <article class="project">
             <div class="project-visual placeholder"><span class="visual-symbol">◎ live</span></div>
             <div class="project-content">
-              <div class="project-topline"><span class="project-type">Real-time full stack</span><span class="project-no">04</span></div>
+              <div class="project-topline"><span class="project-type">Real-time full stack</span><span class="project-no">03</span></div>
               <h3>CricketConnect</h3>
               <p>A cricket ground booking and match management platform with real-time scoring, role-based access, and concurrent booking safeguards.</p>
               <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Socket.IO</span></div>
-              <div class="project-links"><a href="https://github.com/Anujzdv/CricketConnect" target="_blank" rel="noreferrer">Source repository ↗</a></div>
+              <div class="project-links"><a href="https://cricket-connect.vercel.app/" target="_blank" rel="noreferrer">Live app ↗</a><a href="https://github.com/Anujzdv/CricketConnect" target="_blank" rel="noreferrer">Source repository ↗</a></div>
             </div>
           </article>
           <article class="project">
             <div class="project-visual placeholder"><span class="visual-symbol">PDF → AI</span></div>
             <div class="project-content">
-              <div class="project-topline"><span class="project-type">Retrieval augmented generation</span><span class="project-no">05</span></div>
+              <div class="project-topline"><span class="project-type">Retrieval augmented generation</span><span class="project-no">04</span></div>
               <h3>RAG PDF Chatbot</h3>
               <p>Ask questions over uploaded PDFs and get answers grounded in retrieved passages, with page-level source references.</p>
               <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LangChain</span><span class="tag">ChromaDB</span></div>
@@ -175,53 +175,17 @@
           <article class="project">
             <div class="project-visual placeholder"><span class="visual-symbol">🎙 → AI</span></div>
             <div class="project-content">
-              <div class="project-topline"><span class="project-type">Meeting intelligence</span><span class="project-no">06</span></div>
+              <div class="project-topline"><span class="project-type">Meeting intelligence</span><span class="project-no">05</span></div>
               <h3>AI Meeting Assistant</h3>
               <p>An AI meeting assistant that transcribes recordings, summarizes conversations, extracts decisions and action items, and supports questions over meeting transcripts.</p>
               <div class="tags"><span class="tag">Python</span><span class="tag">Whisper</span><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Mistral AI</span></div>
               <div class="project-links"><a href="https://github.com/Anujzdv/AI-Meeting-Assistant" target="_blank" rel="noreferrer">Source repository ↗</a></div>
             </div>
           </article>
-          <article class="project">
-            <div class="project-visual placeholder"><span class="visual-symbol">{ API }</span></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-type">Backend engineering</span><span class="project-no">07</span></div>
-              <h3>User Management API</h3>
-              <p>A layered Spring Boot API with JWT authentication, role-based authorization, input validation, and persistence through JPA.</p>
-              <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">MySQL</span></div>
-              <div class="project-links"><a href="https://github.com/Anujzdv/user-management-api" target="_blank" rel="noreferrer">Source repository ↗</a></div>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-visual placeholder"><span class="visual-symbol">◫ / C</span></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-type">Systems programming</span><span class="project-no">08</span></div>
-              <h3>Huffman File Compression</h3>
-              <p>A modular C17 command-line utility that compresses and restores files using a frequency-built Huffman tree and min-heap.</p>
-              <div class="tags"><span class="tag">C17</span><span class="tag">Algorithms</span><span class="tag">Testing</span></div>
-              <div class="project-links"><a href="https://github.com/Anujzdv/huffman-file-compression" target="_blank" rel="noreferrer">Source repository ↗</a></div>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-visual placeholder"><span class="visual-symbol">mem / pool</span></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-type">Systems programming</span><span class="project-no">09</span></div>
-              <h3>Custom Memory Allocator</h3>
-              <p>A C memory allocator exploring pool-based allocation, linked-list bookkeeping, and basic memory leak detection.</p>
-              <div class="tags"><span class="tag">C</span><span class="tag">Memory management</span><span class="tag">Data structures</span></div>
-              <div class="project-links"><a href="https://github.com/Anujzdv/memory-allocator" target="_blank" rel="noreferrer">Source repository ↗</a></div>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-visual placeholder"><span class="visual-symbol">review()</span></div>
-            <div class="project-content">
-              <div class="project-topline"><span class="project-type">Data structures</span><span class="project-no">10</span></div>
-              <h3>Collaborative Code Review CLI</h3>
-              <p>A C++ console simulation for review queues, threaded comments, voting, search, and leaderboards using core data structures.</p>
-              <div class="tags"><span class="tag">C++17</span><span class="tag">Data structures</span><span class="tag">CLI</span></div>
-              <div class="project-links"><a href="https://github.com/Anujzdv/Collaborative_review" target="_blank" rel="noreferrer">Source repository ↗</a></div>
-            </div>
-          </article>
+          
+          
+          
+          
         </div>
         <p class="more-link">More experiments and repositories live on <a href="https://github.com/Anujzdv?tab=repositories" target="_blank" rel="noreferrer">GitHub ↗</a>. Projects above are selected for this portfolio; repository links remain the fallback for work without a live deployment.</p>
       </div>
@@ -245,6 +209,18 @@
         <div class="education">
           <div class="education-card"><div class="school">GL Bajaj Institute of Technology &amp; Management</div><p class="degree">B.Tech — Computer Science &amp; Engineering</p><p>Dr. A.P.J. Abdul Kalam Technical University · Greater Noida</p><div class="timeline">2023 — 2027</div></div>
           <div class="education-card"><div class="school">What I’m working on</div><p class="degree">Applied AI · Backend engineering · System design</p><p>Learning through product work, implementation, and regular practice with core computer science concepts.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="certifications" aria-labelledby="certificates-heading">
+      <div class="shell">
+        <div class="section-head"><div><div class="section-kicker">Selected credentials</div><h2 id="certificates-heading">Structured learning, alongside building.</h2></div><p class="section-intro">A short selection of training and certificates from the earlier portfolio.</p></div>
+        <div class="cert-grid">
+          <article class="cert-item"><div><span class="cert-issuer">AICTE &amp; AWS Academy</span><h3>AWS Cloud Graduate</h3></div><span class="cert-type">Certificate</span></article>
+          <article class="cert-item"><div><span class="cert-issuer">University of Michigan</span><h3>Python for Everybody</h3></div><span class="cert-type">Certificate</span></article>
+          <article class="cert-item"><div><span class="cert-issuer">University of London</span><h3>OOP in C++</h3></div><span class="cert-type">Certificate</span></article>
+          <article class="cert-item"><div><span class="cert-issuer">MongoDB University</span><h3>Introduction to MongoDB</h3></div><span class="cert-type">Certificate</span></article>
+          <article class="cert-item"><div><span class="cert-issuer">Cisco Networking Academy</span><h3>JavaScript Essentials</h3></div><span class="cert-type">Certificate</span></article>
         </div>
       </div>
     </section>
@@ -288,7 +264,7 @@
     fetch("https://api.github.com/users/Anujzdv/repos?sort=updated&per_page=100")
       .then(function (response) { if (!response.ok) throw new Error("GitHub request unavailable"); return response.json(); })
       .then(function (repos) {
-        const featured = new Set(["moon-devs-studio-idea-machine", "syntaxflow-frontend", "syntaxflow-backend", "ai-talent-intelligence-platform", "CricketConnect", "RAG-PDF-ChatBot", "user-management-api", "huffman-file-compression", "memory-allocator", "Collaborative_review"]);
+        const featured = new Set(["moon-devs-studio-idea-machine", "syntaxflow-frontend", "syntaxflow-backend", "ai-talent-intelligence-platform", "CricketConnect", "RAG-PDF-ChatBot", "AI-Meeting-Assistant"]);
         const latest = repos.filter(function (repo) { return !repo.fork && !featured.has(repo.name) && repo.name !== "anujzdv.github.io" && repo.name !== "Anujzdv"; }).slice(0, 3);
         if (!latest.length) return;
         const list = document.getElementById("repoUpdates");
