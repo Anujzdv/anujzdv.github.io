@@ -33,6 +33,9 @@ The experience section lists virtual internships with EduSkills, AICTE, AWS Acad
 ## Coding practice
 
 - **LeetCode:** [anujzdv](https://leetcode.com/u/anujzdv/)
+- **Codeforces:** [anujzdv](https://codeforces.com/profile/anujzdv)
+- **CodeChef:** [anujzdv](https://www.codechef.com/users/anujzdv)
+- **GeeksforGeeks:** [anujzdv](https://www.geeksforgeeks.org/profile/anujzdv)
 
 The responsive static portfolio is hosted on GitHub Pages. Project galleries use optimized screenshots supplied for CricketConnect and SyntaxFlow; click a screenshot to open the full image. Only the four selected projects above are featured; source repositories provide a fallback where a live deployment is unavailable.
 
