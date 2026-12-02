@@ -9,7 +9,7 @@ Personal portfolio for software engineering work across applied AI, backend syst
 
 ## Featured projects
 
-1. **CricketConnect:** [Live app](https://cricket-connect.vercel.app/) · [Source](https://github.com/Anujzdv/CricketConnect)
+1. **CricketConnect:** [Live app](https://cricketconnectlive.netlify.app/) · [Source](https://github.com/Anujzdv/CricketConnect)
 2. **AI Meeting Assistant:** [Source](https://github.com/Anujzdv/AI-Meeting-Assistant)
 3. **SyntaxFlow:** [Live app](https://syntaxflow.tech/) · [Frontend](https://github.com/Anujzdv/syntaxflow-frontend) · [Backend](https://github.com/Anujzdv/syntaxflow-backend)
 4. **ReleaseCraft:** [Live app](https://releasecraft.anujzdv.workers.dev/) · [Source](https://github.com/Anujzdv/moon-devs-studio-idea-machine)
